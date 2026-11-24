@@ -64,4 +64,10 @@ class Measurement
 
         return $this;
     }
+
+    public function getFahrenheit(): ?string
+    {
+        $celsius = $this->getCelsius();
+        return ($celsius * 9/5) + 32;
+    }
 }
